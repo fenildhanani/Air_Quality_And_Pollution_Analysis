@@ -1,0 +1,15 @@
+{
+  "rows": 491576,
+  "cities": 333,
+  "states_or_uts": 33,
+  "date_range": [
+    "2015-01-01",
+    "2026-11-25"
+  ],
+  "rows_by_source": {
+    "CPCB daily bulletin": 245690,
+    "Derived: mean of CPCB hourly AQI": 220331,
+    "CPCB daily (Kaggle)": 25555
+  },
+  "cities_without_state": []
+}

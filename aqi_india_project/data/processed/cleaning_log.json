@@ -1,0 +1,43 @@
+{
+  "rows_raw": 25555,
+  "bad_dates_dropped": 0,
+  "duplicates_dropped": 0,
+  "negative_pollutant_values_set_nan": 0,
+  "aqi_out_of_range_set_nan": 538,
+  "missing_before": {
+    "PM2.5": 4255,
+    "PM10": 10702,
+    "NO": 4509,
+    "NO2": 3159,
+    "NOx": 4021,
+    "NH3": 9785,
+    "CO": 1999,
+    "SO2": 3499,
+    "O3": 3510,
+    "Benzene": 5122,
+    "Toluene": 7409,
+    "Xylene": 16417,
+    "AQI": 4789
+  },
+  "missing_after": {
+    "PM2.5": 3642,
+    "PM10": 10033,
+    "NO": 3780,
+    "NO2": 2406,
+    "NOx": 3514,
+    "NH3": 9207,
+    "CO": 1187,
+    "SO2": 2606,
+    "O3": 2546,
+    "Benzene": 4272,
+    "Toluene": 6688,
+    "Xylene": 15910,
+    "AQI": 4789
+  },
+  "rows_clean": 25555,
+  "cities": 22,
+  "date_range": [
+    "2015-01-01",
+    "2020-04-10"
+  ]
+}

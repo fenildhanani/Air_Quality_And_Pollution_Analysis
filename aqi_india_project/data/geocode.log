@@ -1,0 +1,100 @@
+309 to look up
+fail Bahadurgarh <urlopen error _ssl.c:1064: The handshake operation timed out>
+25
+fail Bhilai <urlopen error [Errno 11001] getaddrinfo failed>
+fail Bhilwara <urlopen error [Errno 11001] getaddrinfo failed>
+fail Bhiwadi <urlopen error [Errno 11001] getaddrinfo failed>
+fail Bhiwandi <urlopen error [Errno 11001] getaddrinfo failed>
+fail Bhiwani <urlopen error [Errno 11001] getaddrinfo failed>
+fail Bhubaneswar <urlopen error [Errno 11001] getaddrinfo failed>
+50
+fail Bidar <urlopen error _ssl.c:1064: The handshake operation timed out>
+75
+100
+125
+fail Jamui <urlopen error [Errno 11001] getaddrinfo failed>
+fail Jhalawar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Jhansi <urlopen error [Errno 11001] getaddrinfo failed>
+fail Jhunjhunu <urlopen error [Errno 11001] getaddrinfo failed>
+fail Jind <urlopen error [Errno 11001] getaddrinfo failed>
+fail Jodhpur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kadapa <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kaithal <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kakinada <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kalaburagi <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kalyan <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kanchipuram <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kannur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kanpur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Karauli <urlopen error [Errno 11001] getaddrinfo failed>
+fail Karnal <urlopen error [Errno 11001] getaddrinfo failed>
+fail Karur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Karwar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kashipur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Katihar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Katni <urlopen error [Errno 11001] getaddrinfo failed>
+150
+fail Keonjhar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Khairthal <urlopen error [Errno 11001] getaddrinfo failed>
+fail Khanna <urlopen error [Errno 11001] getaddrinfo failed>
+fail Khora <urlopen error [Errno 11001] getaddrinfo failed>
+fail Khurja <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kishanganj <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kiul <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kohima <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kolar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kolhapur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kollam <urlopen error [Errno 11001] getaddrinfo failed>
+fail Koppal <urlopen error [Errno 11001] getaddrinfo failed>
+fail Korba <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kota <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kotputli <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kozhikode <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kunjemura <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kurnool <urlopen error [Errno 11001] getaddrinfo failed>
+fail Kurukshetra <urlopen error [Errno 11001] getaddrinfo failed>
+fail Latur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Leh <urlopen error [Errno 11001] getaddrinfo failed>
+fail Ludhiana <urlopen error [Errno 11001] getaddrinfo failed>
+fail Machilipatnam <urlopen error [Errno 11001] getaddrinfo failed>
+fail Madhubani <urlopen error [Errno 11001] getaddrinfo failed>
+fail Madikeri <urlopen error [Errno 11001] getaddrinfo failed>
+175
+fail Madurai <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mahad <urlopen error [Errno 11001] getaddrinfo failed>
+fail Maihar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Malegaon <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mandi Gobindgarh <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mandideep <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mandikhera <urlopen error [Errno 11001] getaddrinfo failed>
+fail Manesar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mangalore <urlopen error [Errno 11001] getaddrinfo failed>
+fail Manguraha <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mathura <urlopen error [Errno 11001] getaddrinfo failed>
+fail Meerut <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mehsana <urlopen error [Errno 11001] getaddrinfo failed>
+fail Milupara <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mira-Bhayandar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Modinagar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Moradabad <urlopen error [Errno 11001] getaddrinfo failed>
+fail Motihari <urlopen error [Errno 11001] getaddrinfo failed>
+fail Munger <urlopen error [Errno 11001] getaddrinfo failed>
+fail Muzaffarnagar <urlopen error [Errno 11001] getaddrinfo failed>
+fail Muzaffarpur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Mysuru <urlopen error [Errno 11001] getaddrinfo failed>
+fail Nagaon <urlopen error [Errno 11001] getaddrinfo failed>
+fail Nagapattinam <urlopen error [Errno 11001] getaddrinfo failed>
+fail Nagaur <urlopen error [Errno 11001] getaddrinfo failed>
+200
+fail Nagpur <urlopen error [Errno 11001] getaddrinfo failed>
+fail Naharlagun <urlopen error [Errno 11001] getaddrinfo failed>
+fail Nalbari <urlopen error [Errno 11001] getaddrinfo failed>
+fail Namakkal <urlopen error [Errno 11001] getaddrinfo failed>
+fail Nanded <urlopen error [Errno 11001] getaddrinfo failed>
+fail Nandesari <urlopen error [Errno 11001] getaddrinfo failed>
+fail Noida <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+225
+250
+275
+300
+done 93 approximate

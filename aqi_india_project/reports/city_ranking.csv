@@ -1,0 +1,289 @@
+City,State,Mean_AQI,Median_AQI,Days
+Delhi,Delhi,226.5,218.0,4179
+Ghaziabad,Uttar Pradesh,217.4,206.0,3300
+Greater Noida,Uttar Pradesh,206.1,196.0,1033
+Noida,Uttar Pradesh,205.5,188.2,3307
+Bhiwadi,Rajasthan,204.7,197.6,2939
+Gurugram,Haryana,202.1,191.4,3623
+Byrnihat (Assam),Assam,196.3,177.0,1055
+Faridabad,Haryana,195.0,181.2,3109
+Darbhanga,Bihar,191.8,168.0,455
+Patna,Bihar,190.1,165.0,3656
+Bahadurgarh,Haryana,189.9,187.0,693
+Baghpat,Uttar Pradesh,186.9,172.3,2436
+Dharuhera,Haryana,184.9,176.0,1998
+Singrauli,Madhya Pradesh,182.0,174.8,2748
+Sri Ganganagar,Rajasthan,180.1,169.0,1170
+Ballabgarh,Haryana,178.0,162.0,2315
+Bulandshahr,Uttar Pradesh,176.7,161.0,2829
+Muzaffarnagar,Uttar Pradesh,176.6,161.6,2685
+Meerut,Uttar Pradesh,176.2,162.0,2508
+Lucknow,Uttar Pradesh,174.6,150.0,4101
+Manesar,Haryana,170.6,154.8,2269
+Charkhi Dadri,Haryana,168.6,158.0,1935
+Ahmedabad,Gujarat,167.6,130.0,3135
+Muzaffarpur,Bihar,166.1,136.0,3181
+Sonipat,Haryana,164.6,147.0,1947
+Hisar,Haryana,164.2,142.0,2099
+Siwan,Bihar,161.5,122.4,1256
+Jind,Haryana,158.3,130.3,2278
+Hapur,Uttar Pradesh,158.3,135.0,2557
+Bikaner,Rajasthan,157.8,148.0,1210
+Rohtak,Haryana,157.7,134.0,2791
+Panipat,Haryana,157.3,136.0,2072
+Baddi,Himachal Pradesh,156.3,144.0,1529
+Saharsa,Bihar,156.3,126.0,1414
+Jodhpur,Rajasthan,154.4,140.0,3268
+Hanumangarh,Rajasthan,154.2,136.0,1171
+Angul,Odisha,152.2,137.5,964
+Katihar,Bihar,151.9,112.0,1470
+Bhagalpur,Bihar,151.8,118.0,1659
+Samastipur,Bihar,148.4,116.4,1279
+Fatehabad,Haryana,148.4,128.7,2041
+Hajipur,Bihar,147.5,134.1,2212
+Dhanbad,Jharkhand,147.4,131.0,723
+Bhiwani,Haryana,146.9,128.5,2240
+Tonk,Rajasthan,146.7,134.0,943
+Munger,Bihar,144.8,124.0,1509
+Kurukshetra,Haryana,144.4,124.0,2354
+Araria,Bihar,143.0,120.0,1415
+Mandi Gobindgarh,Punjab,142.4,130.0,2897
+Bileipada,Odisha,141.4,140.0,1154
+Yamunanagar,Haryana,140.6,135.0,2850
+Gwalior,Madhya Pradesh,139.0,126.0,2333
+Jhunjhunu,Rajasthan,138.2,129.0,1017
+Kaithal,Haryana,137.3,115.5,2307
+Chhapra,Bihar,136.7,114.0,785
+Talcher,Odisha,136.6,111.0,2647
+Sikar,Rajasthan,136.5,127.0,1212
+Churu,Rajasthan,136.2,124.0,1174
+Arrah,Bihar,135.9,107.0,1328
+Jaipur,Rajasthan,135.8,126.0,2991
+Bettiah,Bihar,134.7,108.1,1391
+Jorapokhar,Jharkhand,134.7,117.0,1281
+Gaya,Bihar,134.4,114.9,3163
+Kishanganj,Bihar,134.0,109.0,1466
+Narnaul,Haryana,133.8,120.0,2220
+Katni,Madhya Pradesh,132.5,114.9,2398
+Varanasi,Uttar Pradesh,132.2,95.0,3227
+Dausa,Rajasthan,132.1,125.3,1198
+Motihari,Bihar,132.1,105.9,1432
+Sirsa,Haryana,131.2,110.4,2258
+Karnal,Haryana,129.7,108.5,2341
+Bihar Sharif,Bihar,129.4,106.0,1327
+Asansol,West Bengal,129.3,109.0,2833
+Rajgir,Bihar,128.9,95.0,1318
+Nagaur,Rajasthan,128.9,123.0,1132
+Gummidipoondi,Tamil Nadu,128.6,112.0,995
+Sawai Madhopur,Rajasthan,128.4,128.0,991
+Sasaram,Bihar,128.2,109.0,1451
+Pali,Rajasthan,128.0,118.0,3000
+Ujjain,Madhya Pradesh,127.4,120.7,2709
+Mandideep,Madhya Pradesh,127.3,115.2,2935
+Ambala,Haryana,127.2,108.8,2325
+Bharatpur,Rajasthan,126.5,114.0,1009
+Howrah,West Bengal,126.0,90.8,3235
+Barbil,Odisha,125.8,122.0,977
+Kota,Rajasthan,125.7,116.2,3083
+Agra,Uttar Pradesh,125.6,101.0,3055
+Khurja,Uttar Pradesh,125.2,111.0,1409
+Dholpur,Rajasthan,125.2,105.5,1091
+Vapi,Gujarat,124.9,98.0,2161
+Byasanagar,Odisha,124.8,101.0,944
+Cuttack,Odisha,124.5,94.0,958
+Jaisalmer,Rajasthan,124.4,113.0,1173
+Chittorgarh,Rajasthan,124.0,118.0,966
+Nandesari,Gujarat,123.9,113.0,1103
+Nalbari,Assam,123.3,100.0,1173
+Balasore,Odisha,123.0,95.0,983
+Bundi,Rajasthan,122.8,115.0,1098
+Vatva,Gujarat,122.5,112.0,2582
+Aurangabad (Bihar),Bihar,121.6,105.0,722
+Ludhiana,Punjab,121.6,103.9,3127
+Jalore,Rajasthan,121.2,112.0,1031
+Pithampur,Madhya Pradesh,120.9,118.0,3107
+Guwahati,Assam,120.8,86.0,2713
+Begusarai,Bihar,120.4,97.0,712
+Durgapur,West Bengal,120.0,102.0,1018
+Purnia,Bihar,119.5,92.0,850
+Ankleshwar,Gujarat,118.8,102.3,2321
+Chandigarh,Chandigarh,116.3,102.0,2517
+Agartala,Tripura,116.2,90.9,1899
+Visakhapatnam,Andhra Pradesh,116.0,103.8,3028
+Amritsar,Punjab,115.8,100.8,3174
+Rourkela,Odisha,115.4,102.0,1326
+Bhubaneswar,Odisha,115.4,87.0,996
+Kolkata,West Bengal,115.1,80.0,2999
+Bhopal,Madhya Pradesh,114.7,110.2,3076
+Jabalpur,Madhya Pradesh,114.6,99.0,2454
+Kalyan,Maharashtra,114.5,102.0,2201
+Suakati,Odisha,114.3,103.0,1046
+Udaipur,Rajasthan,113.4,106.2,3040
+Rupnagar,Punjab,113.1,101.4,2497
+Jhalawar,Rajasthan,111.6,102.0,1010
+Bhilwara,Rajasthan,110.6,100.0,977
+Baripada,Odisha,110.2,94.0,1225
+Baran,Rajasthan,110.0,104.0,1125
+Brajrajnagar,Odisha,109.9,98.3,2272
+Kanpur,Uttar Pradesh,109.8,98.0,2034
+Jalandhar,Punjab,109.7,99.4,3016
+Panchgaon,Haryana,109.2,84.0,463
+Moradabad,Uttar Pradesh,109.1,102.8,1725
+Barrackpore,West Bengal,108.8,82.5,904
+Banswara,Rajasthan,108.4,102.0,1181
+Buxar,Bihar,108.3,91.0,666
+Ulhasnagar,Maharashtra,108.2,99.0,996
+Dewas,Madhya Pradesh,106.6,101.0,964
+Vrindavan,Uttar Pradesh,106.3,98.7,1744
+Mandikhera,Haryana,106.3,97.4,2218
+Surat,Gujarat,106.1,80.0,1171
+Barmer,Rajasthan,106.0,101.0,1217
+Tumakuru,Karnataka,105.9,105.8,766
+Panchkula,Haryana,105.6,88.8,2659
+Ratlam,Madhya Pradesh,105.5,108.0,993
+Bathinda,Punjab,105.4,94.0,2660
+Mumbai,Maharashtra,104.5,90.0,2998
+Pune,Maharashtra,104.2,95.0,3020
+Keonjhar,Odisha,104.0,90.0,1122
+Ajmer,Rajasthan,103.8,99.0,3008
+Imphal,Manipur,103.2,100.3,841
+Patiala,Punjab,102.8,93.8,2986
+Nagpur,Maharashtra,102.7,89.0,2820
+Nayagarh,Odisha,102.6,89.0,1112
+Malegaon,Maharashtra,102.4,99.0,809
+Chandrapur,Maharashtra,102.2,94.7,2739
+Indore,Madhya Pradesh,102.2,91.2,2496
+Rairangpur,Odisha,102.1,92.0,1137
+Siliguri,West Bengal,101.8,76.0,2747
+Badlapur,Maharashtra,101.8,93.0,1079
+Navi Mumbai,Maharashtra,101.6,100.5,1034
+Parbhani,Maharashtra,101.3,94.0,953
+Bhiwandi,Maharashtra,101.3,94.0,1034
+Karauli,Rajasthan,101.1,91.0,1120
+Jalgaon,Maharashtra,100.7,95.0,1108
+Jalna,Maharashtra,100.5,91.5,920
+Nanded,Maharashtra,100.2,95.0,905
+Pratapgarh,Rajasthan,100.0,96.0,1004
+Khanna,Punjab,99.9,88.6,2906
+Pimpri-Chinchwad,Maharashtra,99.5,85.0,1132
+Dhule,Maharashtra,98.1,93.0,1050
+Gorakhpur,Uttar Pradesh,98.1,90.0,1751
+Dungarpur,Rajasthan,97.7,89.0,948
+Sagar,Madhya Pradesh,96.9,87.6,1340
+Alwar,Rajasthan,96.9,88.6,3007
+Palwal,Haryana,96.4,89.0,702
+Prayagraj,Uttar Pradesh,96.3,85.9,1883
+Nagaon,Assam,96.0,70.0,1160
+Kashipur,Uttarakhand,95.9,91.7,915
+Rajsamand,Rajasthan,95.3,85.0,1158
+Belapur,Maharashtra,95.2,91.0,1057
+Solapur,Maharashtra,94.8,95.0,2569
+Hyderabad,Telangana,94.7,89.0,4099
+Aurangabad (Maharashtra),Maharashtra,94.3,91.0,2976
+Manguraha,Bihar,94.1,86.4,1146
+Ahmednagar,Maharashtra,94.0,87.0,931
+Dehradun,Uttarakhand,93.7,84.7,1306
+Raichur,Karnataka,93.0,97.0,1052
+Chennai,Tamil Nadu,92.8,79.2,4106
+Kunjemura,Chhattisgarh,91.9,81.0,1075
+Firozabad,Uttar Pradesh,91.5,78.0,1790
+Gandhinagar,Gujarat,91.4,85.6,2640
+Haldia,West Bengal,91.1,67.0,1271
+Mahad,Maharashtra,90.3,87.0,1051
+Kochi,Kerala,89.7,80.8,1238
+Thane,Maharashtra,89.5,81.0,1131
+Boisar,Maharashtra,88.8,83.0,879
+Virar,Maharashtra,88.3,76.0,979
+Sirohi,Rajasthan,88.1,82.4,1145
+Tensa,Odisha,86.3,81.1,1061
+Tumidih,Chhattisgarh,86.0,80.0,833
+Mira-Bhayandar,Maharashtra,85.8,72.0,933
+Amravati,Maharashtra,85.2,86.0,1157
+Kollam,Kerala,84.8,77.2,1730
+Nashik,Maharashtra,84.7,79.4,2926
+Akola,Maharashtra,84.6,83.0,1129
+Satna,Madhya Pradesh,83.8,70.0,2777
+Sangli,Maharashtra,82.8,74.0,1021
+Rajamahendravaram,Andhra Pradesh,82.5,64.9,3039
+Bengaluru,Karnataka,80.9,75.0,4133
+Bidar,Karnataka,80.5,81.0,846
+Hosur,Tamil Nadu,80.1,70.6,503
+Kolhapur,Maharashtra,79.3,68.0,1170
+Dindigul,Tamil Nadu,79.2,51.0,559
+Amaravati,Andhra Pradesh,79.0,65.0,2931
+Milupara,Chhattisgarh,78.8,71.0,743
+Bareilly,Uttar Pradesh,78.7,72.0,1488
+Latur,Maharashtra,77.7,73.0,1102
+Chhal,Chhattisgarh,77.7,72.9,1060
+Chittoor,Andhra Pradesh,77.2,70.0,1070
+Jhansi,Uttar Pradesh,77.2,72.0,977
+Tirumala,Andhra Pradesh,76.0,62.0,574
+Dharwad,Karnataka,75.2,73.0,1019
+Kohima,Nagaland,74.9,68.0,929
+Raipur,Chhattisgarh,74.7,75.0,1312
+Tirupur,Tamil Nadu,73.9,62.8,840
+Tirupati,Andhra Pradesh,73.7,68.0,1106
+Srinagar,Jammu and Kashmir,73.4,60.0,1038
+Hubballi,Karnataka,73.0,63.0,2556
+Bilaspur,Chhattisgarh,72.7,70.1,1523
+Udupi,Karnataka,72.5,69.0,745
+Chengalpattu,Tamil Nadu,72.4,61.0,490
+Vijayawada,Andhra Pradesh,70.9,66.0,1752
+Salem,Tamil Nadu,70.7,68.0,601
+Kolar,Karnataka,70.1,59.2,1227
+Damoh,Madhya Pradesh,70.0,55.0,2359
+Haveri,Karnataka,69.6,58.5,434
+Ernakulam,Kerala,69.6,63.8,805
+Kadapa,Andhra Pradesh,69.4,63.0,1052
+Anantapur,Andhra Pradesh,69.1,66.0,1197
+Yadgir,Karnataka,68.9,66.6,2035
+Mangalore,Karnataka,68.4,61.0,1679
+Rishikesh,Uttarakhand,67.2,62.0,914
+Chikkaballapur,Karnataka,66.8,59.5,2555
+Korba,Chhattisgarh,66.7,65.0,1241
+Kannur,Kerala,66.6,63.3,1874
+Thrissur,Kerala,65.4,59.0,1648
+Naharlagun,Arunachal Pradesh,65.1,50.8,936
+Hassan,Karnataka,64.9,63.0,1108
+Coimbatore,Tamil Nadu,64.5,58.0,1978
+Eloor,Kerala,64.3,62.0,2007
+Bhilai,Chhattisgarh,64.1,58.0,1390
+Thiruvananthapuram,Kerala,63.7,58.0,3264
+Karur,Tamil Nadu,63.5,59.5,320
+Vellore,Tamil Nadu,63.0,51.0,585
+Cuddalore,Tamil Nadu,62.5,50.0,965
+Koppal,Karnataka,61.7,56.0,630
+Ramanagara,Karnataka,61.0,52.8,2067
+Ooty,Tamil Nadu,60.8,57.0,826
+Belagavi,Karnataka,60.6,59.0,615
+Tiruchirappalli,Tamil Nadu,59.3,57.0,354
+Pudukottai,Tamil Nadu,59.2,47.5,382
+Thoothukudi,Tamil Nadu,59.0,56.0,1963
+Maihar,Madhya Pradesh,58.7,53.8,1902
+Davanagere,Karnataka,58.4,52.8,1386
+Kozhikode,Kerala,58.2,57.4,994
+Puducherry,Puducherry,57.3,50.0,965
+Shivamogga,Karnataka,56.8,54.0,2028
+Kanchipuram,Tamil Nadu,56.6,54.0,550
+Virudhunagar,Tamil Nadu,56.3,49.0,410
+Gadag,Karnataka,55.3,50.0,1388
+Mysuru,Karnataka,54.7,52.0,2260
+Perundurai,Tamil Nadu,53.9,46.0,318
+Vijayapura,Karnataka,53.6,48.8,1931
+Karwar,Karnataka,53.5,53.0,403
+Kalaburagi,Karnataka,52.1,50.0,1010
+Ariyalur,Tamil Nadu,51.0,47.0,875
+Bagalkot,Karnataka,50.7,46.0,2015
+Madurai,Tamil Nadu,50.7,48.0,418
+Silchar,Assam,49.8,51.0,1264
+Shillong,Meghalaya,48.9,36.0,1852
+Chikkamagaluru,Karnataka,48.8,45.2,1885
+Sivasagar,Assam,48.6,50.8,1368
+Gangtok,Sikkim,48.0,45.0,1220
+Ramanathapuram,Tamil Nadu,47.3,41.0,1014
+Chamarajanagar,Karnataka,45.1,44.0,1945
+Thanjavur,Tamil Nadu,44.0,40.0,350
+Aizawl,Mizoram,43.5,33.0,1949
+Palkalaiperur,Tamil Nadu,41.5,37.0,723
+Madikeri,Karnataka,39.9,35.6,1990
+Tirunelveli,Tamil Nadu,33.0,32.0,388

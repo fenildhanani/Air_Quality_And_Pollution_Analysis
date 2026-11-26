@@ -1,0 +1,6 @@
+s_no,vehicle_type,vehicle_count,share_pct,is_outlier
+1,E-Rickshaw,8069,94.37,True
+2,Motorcycle,6,0.07,False
+3,Scooter,441,5.16,False
+4,Moped,29,0.34,False
+5,Motor Car,5,0.06,False

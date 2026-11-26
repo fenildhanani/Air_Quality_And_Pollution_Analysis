@@ -1,0 +1,161 @@
+Model,MAE,RMSE,R2,City
+Persistence (today = tomorrow),28.31,38.996,0.85,Delhi
+7-day moving average,36.238,48.157,0.771,Delhi
+Linear Regression,27.407,36.914,0.865,Delhi
+Random Forest,27.876,38.06,0.857,Delhi
+Persistence (today = tomorrow),9.021,12.701,0.724,Bengaluru
+7-day moving average,12.218,16.688,0.524,Bengaluru
+Linear Regression,9.047,12.25,0.743,Bengaluru
+Random Forest,9.285,12.625,0.727,Bengaluru
+Persistence (today = tomorrow),14.134,20.905,0.486,Chennai
+7-day moving average,17.397,24.133,0.315,Chennai
+Linear Regression,14.03,19.494,0.553,Chennai
+Random Forest,14.423,21.115,0.476,Chennai
+Persistence (today = tomorrow),19.031,27.124,0.774,Lucknow
+7-day moving average,24.711,33.59,0.654,Lucknow
+Linear Regression,19.183,26.614,0.783,Lucknow
+Random Forest,19.814,27.204,0.773,Lucknow
+Persistence (today = tomorrow),6.399,9.467,0.73,Hyderabad
+7-day moving average,7.984,10.976,0.637,Hyderabad
+Linear Regression,6.758,9.467,0.73,Hyderabad
+Random Forest,7.278,10.806,0.648,Hyderabad
+Persistence (today = tomorrow),20.902,29.4,0.791,Patna
+7-day moving average,24.83,34.281,0.716,Patna
+Linear Regression,21.569,28.949,0.797,Patna
+Random Forest,22.705,30.861,0.769,Patna
+Persistence (today = tomorrow),33.885,46.832,0.704,Gurugram
+7-day moving average,39.289,52.807,0.623,Gurugram
+Linear Regression,31.681,43.461,0.745,Gurugram
+Random Forest,32.523,44.222,0.736,Gurugram
+Persistence (today = tomorrow),37.566,50.029,0.722,Noida
+7-day moving average,41.301,53.951,0.677,Noida
+Linear Regression,35.155,46.385,0.761,Noida
+Random Forest,36.736,48.147,0.743,Noida
+Persistence (today = tomorrow),35.413,47.817,0.758,Ghaziabad
+7-day moving average,43.724,56.165,0.667,Ghaziabad
+Linear Regression,34.18,45.108,0.785,Ghaziabad
+Random Forest,35.57,46.876,0.768,Ghaziabad
+Persistence (today = tomorrow),20.168,29.645,0.565,Jodhpur
+7-day moving average,22.653,30.954,0.525,Jodhpur
+Linear Regression,19.666,27.319,0.63,Jodhpur
+Random Forest,20.36,27.756,0.618,Jodhpur
+Persistence (today = tomorrow),15.193,29.931,0.293,Thiruvananthapuram
+7-day moving average,17.388,29.262,0.324,Thiruvananthapuram
+Linear Regression,14.639,26.445,0.448,Thiruvananthapuram
+Random Forest,14.439,25.634,0.482,Thiruvananthapuram
+Persistence (today = tomorrow),17.767,26.756,0.869,Howrah
+7-day moving average,23.013,33.251,0.798,Howrah
+Linear Regression,17.806,25.26,0.883,Howrah
+Random Forest,18.583,26.604,0.871,Howrah
+Persistence (today = tomorrow),14.41,20.457,0.672,Varanasi
+7-day moving average,17.902,24.536,0.528,Varanasi
+Linear Regression,14.151,19.773,0.693,Varanasi
+Random Forest,14.75,20.942,0.656,Varanasi
+Persistence (today = tomorrow),19.977,30.598,0.742,Muzaffarpur
+7-day moving average,21.392,30.342,0.746,Muzaffarpur
+Linear Regression,22.746,31.083,0.733,Muzaffarpur
+Random Forest,27.226,36.84,0.625,Muzaffarpur
+Persistence (today = tomorrow),21.68,36.671,0.491,Amritsar
+7-day moving average,22.991,34.938,0.538,Amritsar
+Linear Regression,20.672,32.821,0.592,Amritsar
+Random Forest,21.537,33.425,0.577,Amritsar
+Persistence (today = tomorrow),20.502,27.107,0.571,Gaya
+7-day moving average,22.436,28.95,0.511,Gaya
+Linear Regression,19.293,25.288,0.627,Gaya
+Random Forest,19.91,26.27,0.597,Gaya
+Persistence (today = tomorrow),16.377,22.501,0.683,Ahmedabad
+7-day moving average,20.328,27.663,0.521,Ahmedabad
+Linear Regression,15.918,21.566,0.709,Ahmedabad
+Random Forest,16.983,23.098,0.666,Ahmedabad
+Persistence (today = tomorrow),19.425,30.692,0.59,Ludhiana
+7-day moving average,20.835,30.105,0.605,Ludhiana
+Linear Regression,18.173,27.719,0.666,Ludhiana
+Random Forest,19.832,28.947,0.635,Ludhiana
+Persistence (today = tomorrow),24.016,33.666,0.711,Faridabad
+7-day moving average,27.126,38.935,0.614,Faridabad
+Linear Regression,25.075,33.198,0.719,Faridabad
+Random Forest,29.064,37.835,0.635,Faridabad
+Persistence (today = tomorrow),27.461,38.529,0.525,Pithampur
+7-day moving average,29.091,40.019,0.488,Pithampur
+Linear Regression,25.047,34.838,0.612,Pithampur
+Random Forest,26.355,36.858,0.565,Pithampur
+Persistence (today = tomorrow),20.533,28.991,0.727,Kota
+7-day moving average,25.298,35.324,0.595,Kota
+Linear Regression,19.507,27.155,0.76,Kota
+Random Forest,19.92,27.658,0.751,Kota
+Persistence (today = tomorrow),19.201,27.862,0.725,Bhopal
+7-day moving average,22.531,31.612,0.646,Bhopal
+Linear Regression,18.085,26.01,0.76,Bhopal
+Random Forest,18.747,26.282,0.755,Bhopal
+Persistence (today = tomorrow),16.716,23.585,0.687,Agra
+7-day moving average,20.094,27.454,0.577,Agra
+Linear Regression,15.905,22.144,0.724,Agra
+Random Forest,17.468,23.817,0.681,Agra
+Persistence (today = tomorrow),18.215,27.647,0.529,Udaipur
+7-day moving average,20.606,29.676,0.457,Udaipur
+Linear Regression,17.061,25.287,0.606,Udaipur
+Random Forest,17.762,25.819,0.589,Udaipur
+Persistence (today = tomorrow),15.045,22.854,0.833,Rajamahendravaram
+7-day moving average,22.164,32.534,0.662,Rajamahendravaram
+Linear Regression,14.736,21.79,0.848,Rajamahendravaram
+Random Forest,14.95,22.706,0.835,Rajamahendravaram
+Persistence (today = tomorrow),25.959,37.08,0.625,Visakhapatnam
+7-day moving average,33.294,46.011,0.423,Visakhapatnam
+Linear Regression,24.916,34.938,0.667,Visakhapatnam
+Random Forest,24.805,34.762,0.671,Visakhapatnam
+Persistence (today = tomorrow),11.826,17.257,0.861,Pune
+7-day moving average,15.578,21.571,0.782,Pune
+Linear Regression,11.747,16.505,0.873,Pune
+Random Forest,11.952,16.885,0.867,Pune
+Persistence (today = tomorrow),20.068,29.1,0.529,Jalandhar
+7-day moving average,20.823,28.153,0.559,Jalandhar
+Linear Regression,18.728,25.834,0.629,Jalandhar
+Random Forest,19.324,26.291,0.615,Jalandhar
+Persistence (today = tomorrow),16.042,26.352,0.223,Ajmer
+7-day moving average,18.165,26.874,0.192,Ajmer
+Linear Regression,15.144,23.463,0.384,Ajmer
+Random Forest,15.709,24.005,0.356,Ajmer
+Persistence (today = tomorrow),11.392,18.476,0.602,Alwar
+7-day moving average,12.958,20.088,0.529,Alwar
+Linear Regression,10.826,17.081,0.66,Alwar
+Random Forest,12.71,18.91,0.583,Alwar
+Persistence (today = tomorrow),25.39,37.508,0.339,Pali
+7-day moving average,27.562,37.912,0.324,Pali
+Linear Regression,23.04,33.236,0.481,Pali
+Random Forest,24.023,33.809,0.463,Pali
+Persistence (today = tomorrow),14.309,21.891,0.859,Kolkata
+7-day moving average,18.81,27.149,0.783,Kolkata
+Linear Regression,14.481,21.05,0.869,Kolkata
+Random Forest,14.974,21.655,0.862,Kolkata
+Persistence (today = tomorrow),10.281,14.862,0.829,Mumbai
+7-day moving average,13.542,19.553,0.704,Mumbai
+Linear Regression,10.79,14.713,0.832,Mumbai
+Random Forest,10.9,15.232,0.82,Mumbai
+Persistence (today = tomorrow),19.711,27.346,0.652,Jaipur
+7-day moving average,22.497,30.166,0.576,Jaipur
+Linear Regression,18.306,24.991,0.709,Jaipur
+Random Forest,19.391,26.56,0.672,Jaipur
+Persistence (today = tomorrow),17.575,25.874,0.632,Patiala
+7-day moving average,20.361,28.606,0.55,Patiala
+Linear Regression,16.65,24.009,0.683,Patiala
+Random Forest,17.851,26.422,0.616,Patiala
+Persistence (today = tomorrow),12.929,18.38,0.652,Aurangabad (Maharashtra)
+7-day moving average,14.51,20.636,0.561,Aurangabad (Maharashtra)
+Linear Regression,12.279,17.136,0.697,Aurangabad (Maharashtra)
+Random Forest,13.159,18.49,0.648,Aurangabad (Maharashtra)
+Persistence (today = tomorrow),35.583,48.733,0.629,Bhiwadi
+7-day moving average,38.043,50.137,0.607,Bhiwadi
+Linear Regression,33.353,44.307,0.693,Bhiwadi
+Random Forest,34.614,46.12,0.668,Bhiwadi
+Persistence (today = tomorrow),29.899,42.641,0.65,Mandideep
+7-day moving average,32.99,44.507,0.618,Mandideep
+Linear Regression,28.13,38.793,0.71,Mandideep
+Random Forest,29.006,39.598,0.698,Mandideep
+Persistence (today = tomorrow),16.499,23.672,0.725,Amaravati
+7-day moving average,22.347,30.616,0.54,Amaravati
+Linear Regression,16.084,22.859,0.744,Amaravati
+Random Forest,16.977,23.576,0.727,Amaravati
+Persistence (today = tomorrow),10.92,15.268,0.818,Nashik
+7-day moving average,14.642,20.241,0.68,Nashik
+Linear Regression,10.901,14.792,0.829,Nashik
+Random Forest,11.285,15.398,0.815,Nashik
